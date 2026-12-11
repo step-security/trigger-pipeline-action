@@ -65,7 +65,7 @@ inputs:
 
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/step-security/trigger-pipeline-action:v2.5.0@sha256:f372288798a1ad256d08ffa25a0fba3ece09842dcc82f0713a71479d0a1e6d90' # v2.5.0
+  image: 'docker://ghcr.io/step-security/trigger-pipeline-action:v2.5.1@sha256:b3f3d0bbf801285f09bc70a0e242dc1f0c1a8cff8ac22e558b8e9b3cbe0bc8aa' # v2.5.1
 branding:
   icon: 'send'
   color: 'green'
